@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Cool Website</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+      text-align: center;
+    }
+
+    header {
+      background: #333;
+      color: white;
+      padding: 20px;
+    }
+
+    .container {
+      padding: 30px;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      background: #007BFF;
+      color: white;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    .box {
+      margin-top: 20px;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      display: inline-block;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>My Website 🚀</h1>
+    <p>HTML + CSS + JavaScript</p>
+  </header>
+
+  <div class="container">
+    <button onclick="changeText()">Click Me</button>
+
+    <div class="box">
+      <p id="text">Hello! Click the button to change me 😄</p>
+    </div>
+  </div>
+
+  <script>
+    function changeText() {
+      const text = document.getElementById("text");
+      text.innerHTML = "🔥 You clicked the button! JS is working!";
+      text.style.color = "red";
+    }
+  </script>
+
+</body>
+</html>
